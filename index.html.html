@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muwaddat Naqvi | Advocate High Court — Corporate & Tech Legal Counsel</title>
+  <meta name="description" content="Personal portfolio of Muwaddat Naqvi, Advocate High Court based in Lahore, Pakistan with 10+ years of experience in corporate contracting, SECP compliance, and GovTech legal advisory." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070f1e',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            gold: {
+              500: '#b48a3e',
+              600: '#9a742e',
+              100: '#f5efe2',
+              50: '#fbf8f1',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Clean print styling so the page exports neatly to PDF if needed */
+    @media print {
+      header, .no-print, #toast {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      section {
+        break-inside: avoid;
+        padding-top: 1.5rem !important;
+        padding-bottom: 1.5rem !important;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg {
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-gold-100 selection:text-navy-900">
+
+  <!-- Sticky Minimalist Navigation -->
+  <header class="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#about" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-lg bg-navy-900 text-gold-100 font-serif font-bold text-sm flex items-center justify-center tracking-wide shadow-sm group-hover:bg-navy-800 transition-colors">
+          MN
+        </span>
+        <span class="font-semibold text-navy-900 tracking-tight text-sm sm:text-base">Muwaddat Naqvi</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-navy-900 transition-colors">About</a>
+        <a href="#expertise" class="hover:text-navy-900 transition-colors">Expertise</a>
+        <a href="#experience" class="hover:text-navy-900 transition-colors">Experience</a>
+        <a href="#education" class="hover:text-navy-900 transition-colors">Education</a>
+        <a href="#contact" class="hover:text-navy-900 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Header Action Button -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button onclick="window.print()" title="Print / Save as PDF" class="no-print hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Save PDF
+        </button>
+        <a href="mailto:muwaddata@gmail.com" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 rounded-lg shadow-sm transition-colors">
+          Email Me
+        </a>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-3 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#about" class="block py-2 hover:text-navy-900">About</a>
+      <a href="#expertise" class="block py-2 hover:text-navy-900">Expertise</a>
+      <a href="#experience" class="block py-2 hover:text-navy-900">Experience</a>
+      <a href="#education" class="block py-2 hover:text-navy-900">Education</a>
+      <a href="#contact" class="block py-2 hover:text-navy-900">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="about" class="bg-navy-900 text-white relative overflow-hidden">
+      <!-- Subtle decorative accent -->
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(180,138,62,0.14),transparent_45%)] pointer-events-none"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-gold-100 text-xs font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+            Lahore, Pakistan &bull; Open to Lahore, Islamabad &amp; Remote
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-4">
+            Muwaddat Naqvi
+          </h1>
+          <p class="text-lg sm:text-xl font-medium text-gold-100 mb-6">
+            Advocate High Court &nbsp;|&nbsp; Corporate, Commercial &amp; Tech Legal Counsel
+          </p>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl">
+            Legal professional with 10+ years of experience across commercial contracting, SECP compliance, and dispute resolution—including 3+ years as Programme Officer (Legal) at PITB’s Incubation Wing supporting National Incubation Centres and technology stakeholders. Focused on translating legal risk into practical, business-ready workflows for in-house corporate, compliance, contracts, and GovTech counsel roles.
+          </p>
+
+          <!-- Hero CTAs -->
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+            <a href="mailto:muwaddata@gmail.com" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-gold-500 hover:bg-gold-600 text-white font-semibold text-sm shadow-md transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              Email Me
+            </a>
+            <a href="https://www.linkedin.com/in/muwaddat-naqvi-4615773a" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              LinkedIn Profile
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Credibility Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-14 pt-8 border-t border-white/10">
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white">10+</div>
+            <div class="text-xs sm:text-sm text-slate-400 mt-1">Years Legal Practice</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white">3+ Yrs</div>
+            <div class="text-xs sm:text-sm text-slate-400 mt-1">PITB Incubation Wing</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white">High Court</div>
+            <div class="text-xs sm:text-sm text-slate-400 mt-1">Enrolled Advocate</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white">SECP &amp; IP</div>
+            <div class="text-xs sm:text-sm text-slate-400 mt-1">Corporate &amp; Tech Advisory</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies Section -->
+    <section id="expertise" class="py-16 sm:py-20 bg-white border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-gold-600 mb-2">Core Competencies</p>
+          <h2 class="font-serif text-3xl font-bold text-navy-900">Business-Focused Legal Expertise</h2>
+          <p class="text-slate-600 mt-3 text-sm sm:text-base">
+            Structured to support in-house legal departments, technology companies, and regulatory teams with clear, actionable documentation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-gold-500/50 hover:shadow-sm transition-all">
+            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-100 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            </div>
+            <h3 class="font-semibold text-navy-900 text-lg mb-2">Commercial Contracts</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Drafting, reviewing, and negotiating MSAs, NDAs, SLAs, MoUs, LOIs, employment contracts, and co-founder agreements with clear risk allocation.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-gold-500/50 hover:shadow-sm transition-all">
+            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-100 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <h3 class="font-semibold text-navy-900 text-lg mb-2">Corporate Governance &amp; SECP Compliance</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              SECP filings, company incorporation documentation, board resolutions, statutory records, and ongoing corporate compliance advisory.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-gold-500/50 hover:shadow-sm transition-all">
+            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-100 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="font-semibold text-navy-900 text-lg mb-2">Tech, Startup &amp; IP Advisory</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Entity structuring, intellectual property protection, founder onboarding, and compliance readiness for technology firms and incubation programmes.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-gold-500/50 hover:shadow-sm transition-all">
+            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-100 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+            </div>
+            <h3 class="font-semibold text-navy-900 text-lg mb-2">Dispute Management &amp; Risk Mitigation</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Pre-litigation strategy, legal notices, risk memoranda, and oversight of civil, criminal, labour, and consumer dispute matters.
+            </p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-gold-500/50 hover:shadow-sm transition-all md:col-span-2 lg:col-span-2">
+            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-100 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3 class="font-semibold text-navy-900 text-lg mb-2">Regulatory &amp; Stakeholder Coordination</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Experienced in aligning internal business teams, universities, public-sector departments, and regulatory touchpoints to keep projects compliant and moving smoothly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Timeline -->
+    <section id="experience" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200/80">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-gold-600 mb-2">Career History</p>
+          <h2 class="font-serif text-3xl font-bold text-navy-900">Professional Experience</h2>
+        </div>
+
+        <div class="relative border-l-2 border-slate-300 ml-3 sm:ml-4 space-y-10">
+          <!-- Role 1 -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-gold-500 border-4 border-slate-50"></span>
+            <div class="bg-white p-6 rounded-xl border border-slate-200/80 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                <h3 class="text-lg font-bold text-navy-900">Independent Legal Counsel &amp; Corporate Advisory</h3>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-semibold bg-gold-50 text-gold-600 border border-gold-100 w-fit">2024 – Present</span>
+              </div>
+              <p class="text-sm font-medium text-slate-500 mb-4">Lahore, Pakistan</p>
+              <ul class="space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li>Draft, review, and negotiate commercial agreements, legal notices, and risk memoranda for businesses and individual clients.</li>
+                <li>Advise on corporate documentation, regulatory compliance requirements, and pre-litigation dispute strategy.</li>
+                <li>Manage civil, criminal, labour, and consumer litigation files, including pleadings, legal research, and court proceedings.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-900 border-4 border-slate-50"></span>
+            <div class="bg-white p-6 rounded-xl border border-slate-200/80 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                <h3 class="text-lg font-bold text-navy-900">Programme Officer (Legal)</h3>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-700 w-fit">May 2021 – July 2024</span>
+              </div>
+              <p class="text-sm font-medium text-navy-800 mb-4">Punjab Information Technology Board (PITB) &bull; Lahore</p>
+              <ul class="space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li>Supported legal operations for PITB’s Incubation Wing and the National Expansion Plan of National Incubation Centres (NIC).</li>
+                <li>Drafted and vetted co-founder agreements, employment contracts, NDAs, MoUs, LOIs, board resolutions, and affidavits.</li>
+                <li>Guided startups, universities, and public-sector stakeholders on corporate structuring, intellectual property, and compliance readiness.</li>
+                <li>Conducted legal-awareness sessions and coordinated compliance workflows across internal teams and partner institutions.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-900 border-4 border-slate-50"></span>
+            <div class="bg-white p-6 rounded-xl border border-slate-200/80 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                <h3 class="text-lg font-bold text-navy-900">Partner</h3>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-700 w-fit">November 2017 – May 2021</span>
+              </div>
+              <p class="text-sm font-medium text-navy-800 mb-4">AMR Law Chambers &bull; Lahore</p>
+              <ul class="space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li>Led drafting and review of pleadings, applications, affidavits, and legal notices across civil and criminal matters.</li>
+                <li>Developed case strategies, conducted legal research, and represented clients before relevant courts and forums.</li>
+                <li>Advised clients on statutory remedies, procedural risk, and dispute-resolution options.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Bar Standing -->
+    <section id="education" class="py-16 sm:py-20 bg-white border-b border-slate-200/80">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="text-xs font-bold uppercase tracking-widest text-gold-600 mb-2">Credentials</p>
+          <h2 class="font-serif text-3xl font-bold text-navy-900">Education &amp; Bar Standing</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="text-xs font-semibold uppercase tracking-wider text-gold-600 mb-2">2012 – 2015</div>
+            <h3 class="text-lg font-bold text-navy-900 mb-1">LL.B. (Bachelor of Laws)</h3>
+            <p class="text-sm text-slate-600">Punjab University Law College, University of the Punjab</p>
+          </div>
+
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="text-xs font-semibold uppercase tracking-wider text-gold-600 mb-2">Practising Since Jan 2016</div>
+            <h3 class="text-lg font-bold text-navy-900 mb-1">Advocate High Court</h3>
+            <p class="text-sm text-slate-600">Enrolled Legal Practitioner, Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Availability Section -->
+    <section id="contact" class="py-16 sm:py-20 bg-navy-950 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-xs font-bold uppercase tracking-widest text-gold-500 mb-3">Contact &amp; Availability</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4">Available for In-House &amp; Counsel Roles</h2>
+        <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-10">
+          Open to full-time Legal Counsel, Compliance, Contracts Manager, and GovTech advisory opportunities in Lahore, Islamabad, or remote.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10 text-left">
+          <!-- Email Card -->
+          <div class="p-5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-400 mb-1">Email</div>
+            <a href="mailto:muwaddata@gmail.com" class="text-sm font-semibold text-white hover:text-gold-100 break-all">muwaddata@gmail.com</a>
+          </div>
+          <!-- Phone Card -->
+          <div class="p-5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-400 mb-1">Phone / WhatsApp</div>
+            <a href="tel:+923401499744" class="text-sm font-semibold text-white hover:text-gold-100">+92 340 1499 744</a>
+          </div>
+          <!-- LinkedIn Card -->
+          <div class="p-5 rounded-xl bg-white/5 border border-white/10">
+            <div class="text-xs text-slate-400 mb-1">LinkedIn</div>
+            <a href="https://www.linkedin.com/in/muwaddat-naqvi-4615773a" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:text-gold-100">Connect on LinkedIn &rarr;</a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a href="mailto:muwaddata@gmail.com" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-gold-500 hover:bg-gold-600 text-white font-semibold text-sm transition-colors">
+            Send an Email
+          </a>
+          <button id="copy-email-btn" type="button" class="no-print inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            Copy Email Address
+          </button>
+        </div>
+
+        <footer class="mt-16 pt-8 border-t border-white/10 text-xs text-slate-500">
+          &copy; 2026 Muwaddat Naqvi &bull; Advocate High Court, Lahore, Pakistan
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Feedback for Copy Email -->
+  <div id="toast" role="status" aria-live="polite" class="no-print fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-lg bg-navy-900 text-white text-sm font-medium shadow-lg border border-gold-500/40 opacity-0 pointer-events-none transition-all duration-300 translate-y-2">
+    Email copied: muwaddata@gmail.com
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    // One-click copy email with toast feedback (using execCommand fallback for iFrame safety)
+    const copyBtn = document.getElementById('copy-email-btn');
+    const toast = document.getElementById('toast');
+    const emailToCopy = 'muwaddata@gmail.com';
+    let toastTimer;
+
+    function showToast(message) {
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-2', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = emailToCopy;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'absolute';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast('Email copied: ' + emailToCopy);
+        } catch (err) {
+          showToast('Please copy manually: ' + emailToCopy);
+        }
+        document.body.removeChild(tempInput);
+      });
+    }
+  </script>
+</body>
+</html>
